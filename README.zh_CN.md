@@ -53,7 +53,7 @@ cf-warp-wireguard-gen --teams-jwt YOUR_JWT_TOKEN > warp.conf
    console.log(document.querySelector("meta[http-equiv='refresh']").content.split("=")[2])
    ```
 
-### Command-line options
+### 命令行选项
 
 ```
 Options:
@@ -67,17 +67,17 @@ Options:
   -V, --version                    Print version
 ```
 
-### Saving credentials
+### 正在保存凭据
 
-To save credentials for later reuse:
+保存凭据以供日后重复使用:
 
 ```bash
 cf-warp-wireguard-gen --save-credentials credentials.json > warp.conf
 ```
 
-## Output
+## 输出
 
-The tool outputs a standard WireGuard configuration file to stdout:
+该工具会将标准的 WireGuard 配置文件输出到标准输出:
 
 ```ini
 [Interface]
@@ -92,16 +92,16 @@ Endpoint = <warp-endpoint>
 PersistentKeepalive = 25
 ```
 
-For Teams enrollment, the Client ID (Reserved field) is also printed to stderr.
+对于 Teams 注册，客户端 ID（保留字段）也会打印到 stderr.
 
-## Dependencies
+## 依赖项
 
-This tool uses the [warp-wireguard-gen](https://crates.io/crates/warp-wireguard-gen) library.
+该工具使用 [warp-wireguard-gen](https://crates.io/crates/warp-wireguard-gen) 库.
 
-## License
+## 许可
 
-This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
+本项目采用 GNU 通用公共许可证 v3.0 授权 - 有关详细信息，请参阅 [LICENSE](LICENSE) 文件.
 
-## Disclaimer
+## 免责声明
 
-This tool is not affiliated with Cloudflare. Use at your own risk and in accordance with Cloudflare's Terms of Service.
+此工具与 Cloudflare 无任何关联。使用风险自负，并请遵守 Cloudflare 的服务条款.
