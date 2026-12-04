@@ -6,17 +6,17 @@
 
 ## 功能
 
-- Generate WireGuard configs for standard Cloudflare WARP
-- Support for WARP+ license keys
-- Cloudflare Zero Trust (Teams) enrollment via JWT token
-- Optional credential saving for later reuse
+- 为标准 Cloudflare WARP 生成 WireGuard 配置
+- 支持 WARP+ 许可证密钥
+- 通过 JWT 令牌注册 Cloudflare Zero Trust (Teams) 认证
+- 可选择保存凭证以供后续重复使用
 
 ## 安装
 
-### From source
+### 来自源文件
 
-- Open the folder containing cf-warp-wireguard-gen.exe. In an empty area of the folder, hold down the Shift key and right-click, then select “Open PowerShell window here” (or “Open in Terminal”).
-- Enter the following command (replace <Paste Your JWT_TOKEN> with the string you just copied), then press Enter.
+- 打开存放 cf-warp-wireguard-gen.exe 的文件夹，在文件夹空白处按住 Shift 键 + 鼠标右键，选择 “在此处打开 PowerShell 窗口”（或“在终端中打开”）
+- 输入以下命令（将 <粘贴你的JWT_TOKEN> 替换为刚刚复制的字符串），按回车.
 
 ```bash
 .\cf-warp-wireguard-gen.exe --teams-jwt "<粘贴你的JWT_TOKEN>" --device-name "Windows-PC" > wg-teams.conf
