@@ -1,3 +1,5 @@
+[English](/README.md) | | [中文](/README.zh_CN.md)
+
 # cf-warp-wireguard-gen
 
 A CLI tool to generate WireGuard configuration files for Cloudflare WARP.
