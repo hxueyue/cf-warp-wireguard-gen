@@ -2,7 +2,7 @@
 
 # cf-warp-wireguard-gen
 
-A CLI tool to generate WireGuard configuration files for Cloudflare WARP.
+用于为Cloudflare wARP 生成 WireGuard 配置文件的CLI工具
 
 ## Features
 
