@@ -17,13 +17,7 @@ A CLI tool to generate WireGuard configuration files for Cloudflare WARP.
 cargo install --path .
 ```
 
-### Build from source
 
-```bash
-cargo build --release
-```
-
-The binary will be available at `target/release/cf-warp-wireguard-gen`.
 
 ## Usage
 
