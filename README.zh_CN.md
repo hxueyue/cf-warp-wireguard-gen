@@ -24,31 +24,31 @@
 
 
 
-## Usage
+## 用法
 
-### Basic usage (free WARP)
+### 基本用法（免费 WARP）
 
 ```bash
 cf-warp-wireguard-gen > warp.conf
 ```
 
-### With WARP+ license
+### 附带 WARP+ 许可证
 
 ```bash
 cf-warp-wireguard-gen --license YOUR_WARP_PLUS_LICENSE > warp.conf
 ```
 
-### Cloudflare Zero Trust (Teams) enrollment
+### Cloudflare 零信任（Teams）注册
 
 ```bash
 cf-warp-wireguard-gen --teams-jwt YOUR_JWT_TOKEN > warp.conf
 ```
 
-#### Obtaining the JWT token
+#### 获取 JWT 令牌
 
-1. Visit `https://<team-name>.cloudflareaccess.com/warp`
-2. Authenticate as you would with the official WARP client
-3. Extract the JWT token from the page source or use browser console:
+1. 访问 `https://<team-name>.cloudflareaccess.com/warp`
+2. 像使用官方 WARP 客户端一样进行身份验证
+3. 从页面源代码中提取 JWT 令牌，或使用浏览器控制台:
    ```javascript
    console.log(document.querySelector("meta[http-equiv='refresh']").content.split("=")[2])
    ```
