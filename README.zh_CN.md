@@ -4,14 +4,14 @@
 
 用于为Cloudflare wARP 生成 WireGuard 配置文件的CLI工具
 
-## Features
+## 功能
 
 - Generate WireGuard configs for standard Cloudflare WARP
 - Support for WARP+ license keys
 - Cloudflare Zero Trust (Teams) enrollment via JWT token
 - Optional credential saving for later reuse
 
-## Installation
+## 安装
 
 ### From source
 
